@@ -1,0 +1,5 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Posttest7" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+ame="Theme.Posttest7" parent="Base.Theme.Posttest7" />
+</resources>
